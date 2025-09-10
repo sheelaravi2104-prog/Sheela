@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheela | Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+    .resume {
+      max-width: 800px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid #0073e6;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      color: #0073e6;
+    }
+    header p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: #555;
+    }
+    section {
+      margin-bottom: 25px;
+    }
+    h2 {
+      font-size: 20px;
+      color: #0073e6;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    .skills span {
+      display: inline-block;
+      background: #0073e6;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 20px;
+      margin: 5px 5px 0 0;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <header>
+      <h1>Sheela Ravi</h1>
+      <p>Email: sheela@email.com | Phone: +91-XXXXXXXXXX | Location: India</p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>A motivated individual with strong skills in [your field/interest]. Passionate about learning and applying knowledge to achieve results.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Bachelor of Science in Computer Science</strong> - XYZ University (2021 - 2024)</li>
+        <li><strong>Higher Secondary Education</strong> - ABC School (2019 - 2021)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <ul>
+        <li><strong>Internship at Company Name</strong> - Web Development (June 2023 - Aug 2023)<br>
+        - Built responsive websites using HTML, CSS, and JavaScript.<br>
+        - Collaborated with team to improve UI/UX design.</li>
+      </ul>
+    </section>
+
+    <section class="skills">
+      <h2>Skills</h2>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Java</span>
+      <span>Python</span>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Portfolio Website</strong> - Designed and coded a personal portfolio using HTML, CSS, and JS.</li>
+        <li><strong>Resume Builder</strong> - Created a tool to generate resumes using CSS styling.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
